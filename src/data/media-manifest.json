@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-07T15:54:57.752Z",
+  "generatedAt": "2026-11-25T23:17:33.064Z",
   "generatedBy": "scripts/media-build.mjs",
   "note": "Production media. Keys are storage-agnostic and carry NO URL: src/lib/media.ts joins a rendition path to PUBLIC_MEDIA_BASE_URL, which is the local mirror in development and the R2 delivery host in production. Rendition names are content-addressed, so a name that matches is bytes that match — that is what makes the cache immutable and the sync a set difference. Regenerate with `npm run media:build`.",
   "encoder": {
@@ -7041,6 +7041,1003 @@
         "crop": null
       },
       "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-07: Captura de ecrã 2026-11-07, às 15.53.17.png."
+    },
+    "owner/a2ed18ed5207/image": {
+      "key": "owner/a2ed18ed5207/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 644,
+      "aspectRatio": 2.1739,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/a2ed18ed5207/image/560.a1f9b0cb.webp",
+          "sha256": "a1f9b0cbe4a6d26ac1c7537a347063214b6e61fbac3eb7c8c83bd99fe34bd9e7",
+          "width": 560,
+          "height": 258,
+          "bytes": 16998,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/a2ed18ed5207/image/560.2f0507d0.avif",
+          "sha256": "2f0507d078e139415cf08a1c4bf8b2385092b57b46dfe9e6cbd989c247c598fa",
+          "width": 560,
+          "height": 258,
+          "bytes": 9028,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/a2ed18ed5207/image/960.2a74c291.webp",
+          "sha256": "2a74c29101d229e79b2e8dbcc97984d92b44d8f1e49a6291c5a2457c45c6abe9",
+          "width": 960,
+          "height": 442,
+          "bytes": 32278,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/a2ed18ed5207/image/960.f35a1d0b.avif",
+          "sha256": "f35a1d0ba3fe481ec1da586f90c478bb9887521edb339a1775680e4a1eb97ad9",
+          "width": 960,
+          "height": 442,
+          "bytes": 15409,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/a2ed18ed5207/image/1400.fb83012d.webp",
+          "sha256": "fb83012d807f8b8c315675d1cde4b3802106382a9a714ef6788a9cdba20c5a20",
+          "width": 1400,
+          "height": 644,
+          "bytes": 50356,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/a2ed18ed5207/image/1400.fb370685.avif",
+          "sha256": "fb370685d91a98917570abc21059e2ec151aa9764975e57f539cf4e8b75bc0d5",
+          "width": 1400,
+          "height": 644,
+          "bytes": 22168,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 146237,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/a2ed18ed5207/NVF_Antiqvvm_VS_capa_01_corrigida.png",
+        "size": 2029027,
+        "mtimeMs": 1795113246033,
+        "naturalWidth": 2048,
+        "naturalHeight": 942
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-19: NVF_Antiqvvm_VS_capa_01_corrigida.png."
+    },
+    "owner/ee4b37071ff8/image": {
+      "key": "owner/ee4b37071ff8/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 568,
+      "aspectRatio": 2.4648,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/ee4b37071ff8/image/560.6dc23b0f.webp",
+          "sha256": "6dc23b0fcd8422084309fe6c9348da48d8c850f6a22be1c3c39a4fc3b5a238f6",
+          "width": 560,
+          "height": 228,
+          "bytes": 6368,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/ee4b37071ff8/image/560.788cee88.avif",
+          "sha256": "788cee883ca56856c10f44c54cdf98f374c123f6bff3ac18e46d9ae8d1f9e76c",
+          "width": 560,
+          "height": 228,
+          "bytes": 3428,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/ee4b37071ff8/image/960.4f87fd00.webp",
+          "sha256": "4f87fd00a6cfe49a5eaeb2809066ce899ac7ff25e52f0c626a4121b4e98bb331",
+          "width": 960,
+          "height": 390,
+          "bytes": 12066,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/ee4b37071ff8/image/960.5f6cd75e.avif",
+          "sha256": "5f6cd75ec774042c154096c1e5643d0d661046c0e01d2ff1559c5ea4b2ef4f51",
+          "width": 960,
+          "height": 390,
+          "bytes": 5155,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/ee4b37071ff8/image/1400.d3259a4d.webp",
+          "sha256": "d3259a4d1cfe019cc8e21a97feacc31a0b510fbe1c1aac11eb47ad57ca56bce7",
+          "width": 1400,
+          "height": 568,
+          "bytes": 18528,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/ee4b37071ff8/image/1400.b6061598.avif",
+          "sha256": "b6061598324b2af11ed8535b503a0aaae0569e64e9b823191d11ccd4914262b8",
+          "width": 1400,
+          "height": 568,
+          "bytes": 7560,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 53105,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/ee4b37071ff8/NVF_Filmin_VS_capa_02.png",
+        "size": 720086,
+        "mtimeMs": 1795113640723,
+        "naturalWidth": 2048,
+        "naturalHeight": 832
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-19: NVF_Filmin_VS_capa_02.png."
+    },
+    "owner/f8b9074cef15/image": {
+      "key": "owner/f8b9074cef15/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 780,
+      "aspectRatio": 1.7949,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/f8b9074cef15/image/560.1c2a29ab.webp",
+          "sha256": "1c2a29aba601b862c2bb26b757635d960b93c533caa4e516b950985bf3cb7330",
+          "width": 560,
+          "height": 312,
+          "bytes": 10888,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/f8b9074cef15/image/560.11915f8d.avif",
+          "sha256": "11915f8df7a2c4fb8b74d9aec41762d445f06811084aba558bcf3594e67d4fc2",
+          "width": 560,
+          "height": 312,
+          "bytes": 5735,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/f8b9074cef15/image/960.aa483bd1.webp",
+          "sha256": "aa483bd1dba54a2760a224ec251e9af47a1e26d00abda1b9e0b4f3b655410ace",
+          "width": 960,
+          "height": 534,
+          "bytes": 20574,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/f8b9074cef15/image/960.3954e95b.avif",
+          "sha256": "3954e95b2536d514a2400773b4b9c3a051cf318fc45e41393f75b636d15dd8b0",
+          "width": 960,
+          "height": 534,
+          "bytes": 9995,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/f8b9074cef15/image/1400.66bab457.webp",
+          "sha256": "66bab4570ace60fece8410d06ba4d3d7ddefcc2cc5936293285414d889ae01cb",
+          "width": 1400,
+          "height": 780,
+          "bytes": 31084,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/f8b9074cef15/image/1400.9f27bdec.avif",
+          "sha256": "9f27bdec532a3bae57b32b01bda02d0c998c84d81ebbcb81ac52279a9a46a04e",
+          "width": 1400,
+          "height": 780,
+          "bytes": 14362,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 92638,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/f8b9074cef15/NVF_Karl_Lagerfeld_VS_capa_03.png",
+        "size": 1130404,
+        "mtimeMs": 1795200649041,
+        "naturalWidth": 2048,
+        "naturalHeight": 1141
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-20: NVF_Karl_Lagerfeld_VS_capa_03.png."
+    },
+    "owner/cdcb3e01bfc8/image": {
+      "key": "owner/cdcb3e01bfc8/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 960,
+      "height": 460,
+      "aspectRatio": 2.087,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/cdcb3e01bfc8/image/560.b869658f.webp",
+          "sha256": "b869658fe64efefa6414d2c40819a9ec357763188f13f869b59164a369409852",
+          "width": 560,
+          "height": 268,
+          "bytes": 7942,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/cdcb3e01bfc8/image/560.946d09e5.avif",
+          "sha256": "946d09e52644daba8519ba7a9c8f4fbaed627c21ea96e63fdf34764b405459d7",
+          "width": 560,
+          "height": 268,
+          "bytes": 4800,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/cdcb3e01bfc8/image/960.76b1aecc.webp",
+          "sha256": "76b1aecc377473e7b1f87fbe9589819ab483769ac516d28ab7097567834c159b",
+          "width": 960,
+          "height": 460,
+          "bytes": 13722,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/cdcb3e01bfc8/image/960.2eadd7d5.avif",
+          "sha256": "2eadd7d5c4b9f2b5c832d80d08792e618603d76fe3e04cc2a27456f9a3248e06",
+          "width": 960,
+          "height": 460,
+          "bytes": 7412,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 33876,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/cdcb3e01bfc8/portfolio_NVF_vs_Digiup.png",
+        "size": 377799,
+        "mtimeMs": 1795221655771,
+        "naturalWidth": 1309,
+        "naturalHeight": 627
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-21: portfolio_NVF_vs_Digiup.png."
+    },
+    "owner/2b793d1f67eb/image": {
+      "key": "owner/2b793d1f67eb/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 960,
+      "height": 464,
+      "aspectRatio": 2.069,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/2b793d1f67eb/image/560.f0781576.webp",
+          "sha256": "f0781576d2ec3693f30980d385375db318ea959e207c36c562dd6e8cc4ee5a5d",
+          "width": 560,
+          "height": 270,
+          "bytes": 5564,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/2b793d1f67eb/image/560.96277ec3.avif",
+          "sha256": "96277ec34bee0b0d1852eec11eb7140c65bb3ef300c4010a9dfc031ce1d9cf3f",
+          "width": 560,
+          "height": 270,
+          "bytes": 3163,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/2b793d1f67eb/image/960.f8663855.webp",
+          "sha256": "f8663855b26a0677185f51cfd969abab23783bda5cd1e96c445e276207b2cc26",
+          "width": 960,
+          "height": 464,
+          "bytes": 10584,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/2b793d1f67eb/image/960.d5844898.avif",
+          "sha256": "d58448989bea15967c6d1d4fcdc512317229d1195e34c419be775c73bd9ecf75",
+          "width": 960,
+          "height": 464,
+          "bytes": 6066,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 25377,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/2b793d1f67eb/MADRUGADA_NVF.png",
+        "size": 196995,
+        "mtimeMs": 1795223276463,
+        "naturalWidth": 1329,
+        "naturalHeight": 641
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-21: MADRUGADA_NVF.png."
+    },
+    "owner/7a24834e17c2/image": {
+      "key": "owner/7a24834e17c2/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 960,
+      "height": 530,
+      "aspectRatio": 1.8113,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/7a24834e17c2/image/560.4b8bf99c.webp",
+          "sha256": "4b8bf99cd6f38c2b32f309e0069047c5845c1494d0626bef87bd89ff274df9b2",
+          "width": 560,
+          "height": 310,
+          "bytes": 23578,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/7a24834e17c2/image/560.c32abe7e.avif",
+          "sha256": "c32abe7ede61bd870c0f149e76e317f89e7c4c2ceb863ac54b28d2de3e52d7bb",
+          "width": 560,
+          "height": 310,
+          "bytes": 11626,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/7a24834e17c2/image/960.911c12dd.webp",
+          "sha256": "911c12dd1b9521fc807347a8734dffa6b0b8f51ea50151321b1182d37bbf2420",
+          "width": 960,
+          "height": 530,
+          "bytes": 54314,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/7a24834e17c2/image/960.b2d0e3d0.avif",
+          "sha256": "b2d0e3d0f7c91d9be22b8c67b81486e41236dc5239de38e4cf128984774a4fe1",
+          "width": 960,
+          "height": 530,
+          "bytes": 25892,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 115410,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/7a24834e17c2/The_End_NVF.png",
+        "size": 1323772,
+        "mtimeMs": 1795224814077,
+        "naturalWidth": 1310,
+        "naturalHeight": 724
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-21: The_End_NVF.png."
+    },
+    "owner/0b3b237bdd90/image": {
+      "key": "owner/0b3b237bdd90/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 960,
+      "height": 534,
+      "aspectRatio": 1.7978,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/0b3b237bdd90/image/560.b7cb2677.webp",
+          "sha256": "b7cb267791e5eb6811627a86282ba2a9a91448355283b64e21345b586192f435",
+          "width": 560,
+          "height": 312,
+          "bytes": 9458,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/0b3b237bdd90/image/560.57469ca0.avif",
+          "sha256": "57469ca0868bbaaaab6f0310025c568e446924486f1a6388c083f4716caf6557",
+          "width": 560,
+          "height": 312,
+          "bytes": 5199,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/0b3b237bdd90/image/960.2094496e.webp",
+          "sha256": "2094496ee6dffa49bfcf198c0eeefe8b5aa4efdda754d9f5cf2ee7473cb48e7f",
+          "width": 960,
+          "height": 534,
+          "bytes": 18598,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/0b3b237bdd90/image/960.6475ac5d.avif",
+          "sha256": "6475ac5d3138bcd5d76f19c98405e9877dca669db754db7db7b2b19fed8f2af6",
+          "width": 960,
+          "height": 534,
+          "bytes": 9199,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 42454,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/0b3b237bdd90/The_Book_NVF.png",
+        "size": 504675,
+        "mtimeMs": 1795225635610,
+        "naturalWidth": 1309,
+        "naturalHeight": 728
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-21: The_Book_NVF.png."
+    },
+    "owner/5f408022fe08/image": {
+      "key": "owner/5f408022fe08/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 960,
+      "height": 452,
+      "aspectRatio": 2.1239,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/5f408022fe08/image/560.a213f3ef.webp",
+          "sha256": "a213f3ef96e20395eac845b4cb44429c31a03bc409343f7dcfca97e1d04addf1",
+          "width": 560,
+          "height": 264,
+          "bytes": 6730,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/5f408022fe08/image/560.da921d85.avif",
+          "sha256": "da921d857f443619ba14bbcdf3a9f9cfe40273f0761f7b5d33199f3c77370957",
+          "width": 560,
+          "height": 264,
+          "bytes": 3245,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/5f408022fe08/image/960.99f42961.webp",
+          "sha256": "99f42961e34fa74e27012d6e430f14283dad347b2c11befb5eafdda96060e671",
+          "width": 960,
+          "height": 452,
+          "bytes": 12696,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/5f408022fe08/image/960.7c038f03.avif",
+          "sha256": "7c038f031c7291ff869ee0bc46b22c442582ebd97f22a910062045ca358e6f09",
+          "width": 960,
+          "height": 452,
+          "bytes": 5169,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 27840,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/5f408022fe08/Scene_NVF.png",
+        "size": 518418,
+        "mtimeMs": 1795226331734,
+        "naturalWidth": 1307,
+        "naturalHeight": 616
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-21: Scene_NVF.png."
+    },
+    "owner/a664a76f92f1/image": {
+      "key": "owner/a664a76f92f1/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 960,
+      "height": 508,
+      "aspectRatio": 1.8898,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/a664a76f92f1/image/560.29bc933b.webp",
+          "sha256": "29bc933b900a4615f135777f9baa63f59e68ac556746444f1304ed8a346f8287",
+          "width": 560,
+          "height": 296,
+          "bytes": 10758,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/a664a76f92f1/image/560.f6da43d2.avif",
+          "sha256": "f6da43d2b79bb76f2dabc3e28f2eb91f82d99a44cc28892ff5692737c59cb083",
+          "width": 560,
+          "height": 296,
+          "bytes": 5371,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/a664a76f92f1/image/960.a76288df.webp",
+          "sha256": "a76288df45b95f8e0219ab37458d238bf4d3ee513b47c5996d1bbe49f70a97a6",
+          "width": 960,
+          "height": 508,
+          "bytes": 21360,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/a664a76f92f1/image/960.25016d7a.avif",
+          "sha256": "25016d7a2019d3d6fe915193be48221dfc3df6ddfaa0b1d56ee3a29d42560c71",
+          "width": 960,
+          "height": 508,
+          "bytes": 10020,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 47509,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/a664a76f92f1/Subtitle_NVF.png",
+        "size": 750638,
+        "mtimeMs": 1795227882375,
+        "naturalWidth": 1323,
+        "naturalHeight": 700
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-21: Subtitle_NVF.png."
+    },
+    "owner/8e16730f2aca/image": {
+      "key": "owner/8e16730f2aca/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 764,
+      "aspectRatio": 1.8325,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/8e16730f2aca/image/560.f06bf241.webp",
+          "sha256": "f06bf24177dab5a546728c44c89c56f1262d9c36f6fa48584facec5256c61f17",
+          "width": 560,
+          "height": 306,
+          "bytes": 16552,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/8e16730f2aca/image/560.6fea873b.avif",
+          "sha256": "6fea873be6a326242121a91a9f8100f11b29997b730c0a7ee59762625e4d931f",
+          "width": 560,
+          "height": 306,
+          "bytes": 8829,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/8e16730f2aca/image/960.c37cb0b6.webp",
+          "sha256": "c37cb0b689dac65c2ffecaa5b355cb3461803efc8b6f53232296a3c31a182e3f",
+          "width": 960,
+          "height": 524,
+          "bytes": 34888,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/8e16730f2aca/image/960.221bf32d.avif",
+          "sha256": "221bf32dc7c54bddcf262d4644241c8e58132aa6e31c353d27bb318a9d596b6f",
+          "width": 960,
+          "height": 524,
+          "bytes": 16800,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/8e16730f2aca/image/1400.fa611df3.webp",
+          "sha256": "fa611df346ca0ec3203e7b66c1e7d3e3cdcf681659b07687e95685fa29b228a8",
+          "width": 1400,
+          "height": 764,
+          "bytes": 57140,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/8e16730f2aca/image/1400.192cc7fd.avif",
+          "sha256": "192cc7fd27c387140e55b2a15a135550936277bfcfbff7ec92846fd2051b967f",
+          "width": 1400,
+          "height": 764,
+          "bytes": 25727,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 159936,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/8e16730f2aca/Comuna_Rental_VS.png",
+        "size": 2361519,
+        "mtimeMs": 1795643266975,
+        "naturalWidth": 2048,
+        "naturalHeight": 1118
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-25: Comuna_Rental_VS.png."
+    },
+    "owner/282d01a67d6e/image": {
+      "key": "owner/282d01a67d6e/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 634,
+      "aspectRatio": 2.2082,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/282d01a67d6e/image/560.f229f0ec.webp",
+          "sha256": "f229f0ecd419c7280e1ba949b32e3cb84cfda2e47e4ef0632bc37ac6ed6b6e2a",
+          "width": 560,
+          "height": 254,
+          "bytes": 8172,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/282d01a67d6e/image/560.b3a360e4.avif",
+          "sha256": "b3a360e4b6bcb21d8cc8789284acd8347db5b122ab95a5861e792ecd9080968b",
+          "width": 560,
+          "height": 254,
+          "bytes": 4699,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/282d01a67d6e/image/960.7eb997ef.webp",
+          "sha256": "7eb997ef8da2a36cc3785aa1c051d003ef06e5f3af4fb7411805d4a08d7134f2",
+          "width": 960,
+          "height": 436,
+          "bytes": 15262,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/282d01a67d6e/image/960.d023404c.avif",
+          "sha256": "d023404c2f897f2d8ed82472608cc760eb783ca97c347afec17e1d0bcb371bff",
+          "width": 960,
+          "height": 436,
+          "bytes": 8021,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/282d01a67d6e/image/1400.2936b6ce.webp",
+          "sha256": "2936b6cea2aafac98de5575068f9678109c644bf8e91e039a6a067a0d2cba7a4",
+          "width": 1400,
+          "height": 634,
+          "bytes": 23538,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/282d01a67d6e/image/1400.0f3838a4.avif",
+          "sha256": "0f3838a4a5988b2c6bc76508f11a24e806a1d436a4c2700e997dd8595720ce2a",
+          "width": 1400,
+          "height": 634,
+          "bytes": 11141,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 70833,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/282d01a67d6e/YSL_VS_NVF.png",
+        "size": 686486,
+        "mtimeMs": 1795646223056,
+        "naturalWidth": 2048,
+        "naturalHeight": 928
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-25: YSL_VS_NVF.png."
+    },
+    "owner/463dcb85f0c5/image": {
+      "key": "owner/463dcb85f0c5/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 634,
+      "aspectRatio": 2.2082,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/463dcb85f0c5/image/560.f229f0ec.webp",
+          "sha256": "f229f0ecd419c7280e1ba949b32e3cb84cfda2e47e4ef0632bc37ac6ed6b6e2a",
+          "width": 560,
+          "height": 254,
+          "bytes": 8172,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/463dcb85f0c5/image/560.b3a360e4.avif",
+          "sha256": "b3a360e4b6bcb21d8cc8789284acd8347db5b122ab95a5861e792ecd9080968b",
+          "width": 560,
+          "height": 254,
+          "bytes": 4699,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/463dcb85f0c5/image/960.7eb997ef.webp",
+          "sha256": "7eb997ef8da2a36cc3785aa1c051d003ef06e5f3af4fb7411805d4a08d7134f2",
+          "width": 960,
+          "height": 436,
+          "bytes": 15262,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/463dcb85f0c5/image/960.d023404c.avif",
+          "sha256": "d023404c2f897f2d8ed82472608cc760eb783ca97c347afec17e1d0bcb371bff",
+          "width": 960,
+          "height": 436,
+          "bytes": 8021,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/463dcb85f0c5/image/1400.2936b6ce.webp",
+          "sha256": "2936b6cea2aafac98de5575068f9678109c644bf8e91e039a6a067a0d2cba7a4",
+          "width": 1400,
+          "height": 634,
+          "bytes": 23538,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/463dcb85f0c5/image/1400.0f3838a4.avif",
+          "sha256": "0f3838a4a5988b2c6bc76508f11a24e806a1d436a4c2700e997dd8595720ce2a",
+          "width": 1400,
+          "height": 634,
+          "bytes": 11141,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 70833,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/463dcb85f0c5/YSL_VS_NVF.png",
+        "size": 686486,
+        "mtimeMs": 1795646225592,
+        "naturalWidth": 2048,
+        "naturalHeight": 928
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-25: YSL_VS_NVF.png."
+    },
+    "owner/57fba09f5c6c/image": {
+      "key": "owner/57fba09f5c6c/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 630,
+      "aspectRatio": 2.2222,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/57fba09f5c6c/image/560.3f1ce359.webp",
+          "sha256": "3f1ce359aab878c1af8cec16d4b58c00c99622c306facc9a3a0ea6f581aa393a",
+          "width": 560,
+          "height": 252,
+          "bytes": 7860,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/57fba09f5c6c/image/560.f7728cdc.avif",
+          "sha256": "f7728cdca93b9b0d78e74935d00e66bde84f990a92e9b0011c4a94e3d76984d4",
+          "width": 560,
+          "height": 252,
+          "bytes": 3746,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/57fba09f5c6c/image/960.90ac221b.webp",
+          "sha256": "90ac221b15311711ac2604252ea4ca3b950ed4456c5fa0cf36306aae26120945",
+          "width": 960,
+          "height": 432,
+          "bytes": 15236,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/57fba09f5c6c/image/960.ec3bae89.avif",
+          "sha256": "ec3bae895305b3cb09a98e4792dcab1b5751e7f73f4516c8f4ef4c57aab73fac",
+          "width": 960,
+          "height": 432,
+          "bytes": 6390,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/57fba09f5c6c/image/1400.6ffb99e0.webp",
+          "sha256": "6ffb99e048a0ea8c4f5dff9c5ba32732f65e5faad42b55abb1680abb38e04969",
+          "width": 1400,
+          "height": 630,
+          "bytes": 24142,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/57fba09f5c6c/image/1400.545465d5.avif",
+          "sha256": "545465d5dd5d6a2a63d2a1e0052b1814c1bdade02cd3f0e2d43a3ebd6f59e550",
+          "width": 1400,
+          "height": 630,
+          "bytes": 9228,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 66602,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/57fba09f5c6c/NVF_Filmin_VS_capa_final.png",
+        "size": 1780990,
+        "mtimeMs": 1795648651588,
+        "naturalWidth": 1871,
+        "naturalHeight": 841
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-25: NVF_Filmin_VS_capa_final.png."
     }
   }
 }

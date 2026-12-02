@@ -196,6 +196,214 @@
       "by": "nextvisionfilmsagency@gmail.com",
       "at": "2026-11-07T15:53:48.367Z",
       "status": "ready"
+    },
+    {
+      "id": "a2ed18ed5207",
+      "key": "owner/a2ed18ed5207/image",
+      "kind": "image",
+      "source": "uploads/2026-11-19/a2ed18ed5207/NVF_Antiqvvm_VS_capa_01_corrigida.png",
+      "name": "NVF_Antiqvvm_VS_capa_01_corrigida.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.1.image",
+        "label": "Imagem do carrossel com filme 2"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-19T18:25:51.524Z",
+      "status": "ready"
+    },
+    {
+      "id": "ee4b37071ff8",
+      "key": "owner/ee4b37071ff8/image",
+      "kind": "image",
+      "source": "uploads/2026-11-19/ee4b37071ff8/NVF_Filmin_VS_capa_02.png",
+      "name": "NVF_Filmin_VS_capa_02.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.0.image",
+        "label": "Imagem do carrossel com filme 1"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-19T18:39:32.728Z",
+      "status": "ready"
+    },
+    {
+      "id": "f8b9074cef15",
+      "key": "owner/f8b9074cef15/image",
+      "kind": "image",
+      "source": "uploads/2026-11-20/f8b9074cef15/NVF_Karl_Lagerfeld_VS_capa_03.png",
+      "name": "NVF_Karl_Lagerfeld_VS_capa_03.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.+",
+        "label": "Nova imagem do carrossel"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-20T18:49:10.478Z",
+      "status": "ready"
+    },
+    {
+      "id": "cdcb3e01bfc8",
+      "key": "owner/cdcb3e01bfc8/image",
+      "kind": "image",
+      "source": "uploads/2026-11-21/cdcb3e01bfc8/portfolio_NVF_vs_Digiup.png",
+      "name": "portfolio_NVF_vs_Digiup.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.+",
+        "label": "Nova imagem do carrossel"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-21T00:39:28.222Z",
+      "status": "ready"
+    },
+    {
+      "id": "2b793d1f67eb",
+      "key": "owner/2b793d1f67eb/image",
+      "kind": "image",
+      "source": "uploads/2026-11-21/2b793d1f67eb/MADRUGADA_NVF.png",
+      "name": "MADRUGADA_NVF.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.+",
+        "label": "Nova imagem do carrossel"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-21T01:06:51.856Z",
+      "status": "ready"
+    },
+    {
+      "id": "7a24834e17c2",
+      "key": "owner/7a24834e17c2/image",
+      "kind": "image",
+      "source": "uploads/2026-11-21/7a24834e17c2/The_End_NVF.png",
+      "name": "The_End_NVF.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.5.image",
+        "label": "Imagem do carrossel com filme 6"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-21T01:32:38.984Z",
+      "status": "ready"
+    },
+    {
+      "id": "0b3b237bdd90",
+      "key": "owner/0b3b237bdd90/image",
+      "kind": "image",
+      "source": "uploads/2026-11-21/0b3b237bdd90/The_Book_NVF.png",
+      "name": "The_Book_NVF.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.6.image",
+        "label": "Imagem do carrossel com filme 7"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-21T01:46:13.818Z",
+      "status": "ready"
+    },
+    {
+      "id": "5f408022fe08",
+      "key": "owner/5f408022fe08/image",
+      "kind": "image",
+      "source": "uploads/2026-11-21/5f408022fe08/Scene_NVF.png",
+      "name": "Scene_NVF.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.7.image",
+        "label": "Imagem do carrossel com filme 8"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-21T01:57:55.943Z",
+      "status": "ready"
+    },
+    {
+      "id": "a664a76f92f1",
+      "key": "owner/a664a76f92f1/image",
+      "kind": "image",
+      "source": "uploads/2026-11-21/a664a76f92f1/Subtitle_NVF.png",
+      "name": "Subtitle_NVF.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.8.image",
+        "label": "Imagem do carrossel com filme 9"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-21T02:23:49.087Z",
+      "status": "ready"
+    },
+    {
+      "id": "8e16730f2aca",
+      "key": "owner/8e16730f2aca/image",
+      "kind": "image",
+      "source": "uploads/2026-11-25/8e16730f2aca/Comuna_Rental_VS.png",
+      "name": "Comuna_Rental_VS.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.+",
+        "label": "Nova imagem do carrossel"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-25T21:46:31.539Z",
+      "status": "ready"
+    },
+    {
+      "id": "282d01a67d6e",
+      "key": "owner/282d01a67d6e/image",
+      "kind": "image",
+      "source": "uploads/2026-11-25/282d01a67d6e/YSL_VS_NVF.png",
+      "name": "YSL_VS_NVF.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.+",
+        "label": "Nova imagem do carrossel"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-25T22:20:26.016Z",
+      "status": "ready"
+    },
+    {
+      "id": "463dcb85f0c5",
+      "key": "owner/463dcb85f0c5/image",
+      "kind": "image",
+      "source": "uploads/2026-11-25/463dcb85f0c5/YSL_VS_NVF.png",
+      "name": "YSL_VS_NVF.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.10.image",
+        "label": "Imagem do carrossel com filme 11"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-25T22:36:02.056Z",
+      "status": "ready"
+    },
+    {
+      "id": "57fba09f5c6c",
+      "key": "owner/57fba09f5c6c/image",
+      "kind": "image",
+      "source": "uploads/2026-11-25/57fba09f5c6c/NVF_Filmin_VS_capa_final.png",
+      "name": "NVF_Filmin_VS_capa_final.png",
+      "target": {
+        "screen": "services",
+        "file": "services",
+        "path": "collage.11",
+        "label": "Imagem do carrossel 12"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-11-25T23:15:48.139Z",
+      "status": "ready"
     }
   ]
 }
