@@ -175,7 +175,7 @@
    its slot moves it from there, so a change of slot is transform and opacity only, and the
    token durations carry the motion tiers. src/lib/stage.ts writes the slots. */
 .stage { inline-size: min(100%, var(--stage-max)); margin-block: var(--space-6) var(--space-7); }
-.cm__film { inline-size: min(100%, var(--stage-max)); margin-block-end: var(--space-8); }
+.cm__film { inline-size: calc(min(100%, var(--stage-max)) * var(--stage-film-share)); margin-block-end: var(--space-8); }
 .stage__frames {
   position: relative;
   margin: 0;
@@ -309,6 +309,8 @@
   align-items: start;
   padding: var(--space-5) var(--gutter) 0;
 }
+/* Stacked (a phone): the film's cover first, the shelf of spines under it (owner request, 2026-12-02). */
+@media (max-width: 59.99rem) { .shelf-view .poster { order: -1; } }
 @media (min-width: 60rem) { .shelf-view { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); } }
 .shelf { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-1); }
 .vhs a {

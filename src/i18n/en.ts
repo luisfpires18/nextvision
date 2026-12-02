@@ -48,6 +48,7 @@ export const en: Record<UIKey, string> = {
   'media.mute': 'Mute',
   'media.unmute': 'Unmute',
   'media.playFilm': 'Watch the film',
+  'media.playShowreel': 'Watch the showreel',
   'media.playTrailer': 'Watch the trailer',
   'media.loading': 'Loading',
 
