@@ -39,6 +39,7 @@ export const pt = {
   'media.mute': 'Desligar som',
   'media.unmute': 'Ligar som',
   'media.playFilm': 'Ver o filme',
+  'media.playShowreel': 'Ver Showreel',
   'media.playTrailer': 'Ver trailer',
   'media.loading': 'A carregar',
 

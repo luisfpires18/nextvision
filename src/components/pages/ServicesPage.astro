@@ -163,7 +163,7 @@ const schema = [
 
     {PAGE_CONTENT.services.films.map((film) => (
       <div class="cm__film">
-        <FilmFacade videoId={film.id} posterKey={film.poster} title={film.title} locale={locale} />
+        <FilmFacade videoId={film.id} posterKey={film.poster} title={film.title} label={t('media.playShowreel', locale)} locale={locale} />
       </div>
     ))}
   </section>
