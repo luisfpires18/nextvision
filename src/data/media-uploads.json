@@ -404,6 +404,35 @@
       "by": "nextvisionfilmsagency@gmail.com",
       "at": "2026-11-25T23:15:48.139Z",
       "status": "ready"
+    },
+    {
+      "id": "0309a0609b31",
+      "key": "owner/0309a0609b31/image",
+      "kind": "image",
+      "source": "uploads/2026-12-04/0309a0609b31/We-need-to-talk.PNG",
+      "name": "We need to talk.PNG",
+      "target": {
+        "screen": "novo-projeto",
+        "file": "projeto/we-need-to-talk",
+        "path": "poster.key",
+        "label": "Novo projeto «We Need to Talk» — Capa"
+      },
+      "by": "nextvisionfilmsagency@gmail.com",
+      "at": "2026-12-04T18:27:33.817Z",
+      "status": "pending",
+      "create": {
+        "slug": "we-need-to-talk",
+        "project": {
+          "title": "We Need to Talk",
+          "sourceLocale": "pt",
+          "taglinePt": "O que deveria ser um almoço romântico para celebrar dois anos de namoro transforma-se num desastre quando Jake revela a Emma que nunca trabalhou um único dia na sua vida. À medida que as mentiras vêm ao de cima, Emma começa a questionar toda a relação, enquanto Jake, desesperado por escapar às consequências, leva o absurdo a um novo nível. Uma comédia sobre mentiras, confiança e os limites da irresponsabilidade.",
+          "taglineEn": "What should have been a romantic lunch celebrating their second anniversary turns into a disaster when Jake reveals to Emma that he has never worked a day in his life. As his lies unravel, Emma begins to question their entire relationship, while Jake, desperate to escape the consequences, takes absurdity to a whole new level. A comedy about lies, trust, and the limits of irresponsibility.",
+          "year": "2024",
+          "category": "ficcao",
+          "film": "https://youtu.be/QQfl7LfHZTc",
+          "hidden": false
+        }
+      }
     }
   ]
 }
