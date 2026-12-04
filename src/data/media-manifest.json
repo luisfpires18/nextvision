@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T23:17:33.064Z",
+  "generatedAt": "2026-12-04T18:47:10.332Z",
   "generatedBy": "scripts/media-build.mjs",
   "note": "Production media. Keys are storage-agnostic and carry NO URL: src/lib/media.ts joins a rendition path to PUBLIC_MEDIA_BASE_URL, which is the local mirror in development and the R2 delivery host in production. Rendition names are content-addressed, so a name that matches is bytes that match — that is what makes the cache immutable and the sync a set difference. Regenerate with `npm run media:build`.",
   "encoder": {
@@ -8038,6 +8038,91 @@
         "crop": null
       },
       "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-11-25: NVF_Filmin_VS_capa_final.png."
+    },
+    "owner/b7058802742b/image": {
+      "key": "owner/b7058802742b/image",
+      "kind": "image",
+      "storage": "r2",
+      "contentType": "image/webp",
+      "width": 1400,
+      "height": 1964,
+      "aspectRatio": 0.7128,
+      "formats": [
+        "webp",
+        "avif"
+      ],
+      "renditions": [
+        {
+          "format": "webp",
+          "path": "owner/b7058802742b/image/560.d5e3cafd.webp",
+          "sha256": "d5e3cafd92b4746d67dec35e2419052e0377ed7ded67e2efde4256eaf2dba9d8",
+          "width": 560,
+          "height": 786,
+          "bytes": 32306,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/b7058802742b/image/560.b8217b8b.avif",
+          "sha256": "b8217b8bd0fa1562876d1fa8d9fad39459774e3ecd2a6df109aa3f8050fef027",
+          "width": 560,
+          "height": 786,
+          "bytes": 16933,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/b7058802742b/image/960.1b915655.webp",
+          "sha256": "1b91565501adb81d3b74e03e079f972e30ba1d8469b1214c02b9b1eb3f80557a",
+          "width": 960,
+          "height": 1346,
+          "bytes": 59544,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/b7058802742b/image/960.56891f2c.avif",
+          "sha256": "56891f2c3d44d0abb62304047114ed0235b08e784ed9f2441643ddd20b3d7411",
+          "width": 960,
+          "height": 1346,
+          "bytes": 27448,
+          "contentType": "image/avif"
+        },
+        {
+          "format": "webp",
+          "path": "owner/b7058802742b/image/1400.5d87bc47.webp",
+          "sha256": "5d87bc47328d7416938edc2e18a7da0a0e43304c6956afd3b1e7f423d9c6f791",
+          "width": 1400,
+          "height": 1964,
+          "bytes": 92316,
+          "contentType": "image/webp"
+        },
+        {
+          "format": "avif",
+          "path": "owner/b7058802742b/image/1400.a735d14b.avif",
+          "sha256": "a735d14be57b34304cb8da281363bf31922f6d3cc0cf204b800943d0da78d4fd",
+          "width": 1400,
+          "height": 1964,
+          "bytes": 38611,
+          "contentType": "image/avif"
+        }
+      ],
+      "bytes": 267158,
+      "provenance": "owner",
+      "sourceQuality": "owner-upload",
+      "altStatus": "todo",
+      "alt": null,
+      "source": {
+        "file": "media/incoming/b7058802742b/We-need-to-talk.PNG",
+        "size": 2496834,
+        "mtimeMs": 1796410025146,
+        "naturalWidth": 1600,
+        "naturalHeight": 2244
+      },
+      "recipe": {
+        "crop": null
+      },
+      "notes": "Uploaded in the admin by nextvisionfilmsagency@gmail.com, 2026-12-04: We need to talk.PNG."
     }
   }
 }
