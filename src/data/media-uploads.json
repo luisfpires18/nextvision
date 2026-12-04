@@ -419,7 +419,7 @@
       },
       "by": "nextvisionfilmsagency@gmail.com",
       "at": "2026-12-04T18:27:33.817Z",
-      "status": "pending",
+      "status": "failed",
       "create": {
         "slug": "we-need-to-talk",
         "project": {
@@ -432,7 +432,8 @@
           "film": "https://youtu.be/QQfl7LfHZTc",
           "hidden": false
         }
-      }
+      },
+      "error": "O ficheiro tem 596 px de largura; este lugar precisa de pelo menos 1140 px para não perder qualidade. Use uma versão maior."
     }
   ]
 }
