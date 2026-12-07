@@ -54,7 +54,7 @@ npm run media:backup        # back the sources up to R2         (dry run without
 ```
 
 `npm run archive:source` still exists, but do not run it: its origin now serves this rebuild,
-not WordPress (`CLAUDE.md` §10, rule 1).
+not WordPress (`CLAUDE.md`, Production safety).
 
 Manual deploys are **emergency tooling, not the normal workflow** — normally you push.
 
@@ -107,7 +107,6 @@ domains, attached in Cloudflare rather than in `wrangler.jsonc`.
 | File | Purpose |
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | The rules. Content preservation, motion, media, forms, analytics. |
-| [luisfpires18/ai-workflow](https://github.com/luisfpires18/ai-workflow) | The shared workflow, with `.ai/PROJECT.md` and `.ai/STATE.md`. |
 | [`docs/HANDOVER.md`](docs/HANDOVER.md) | How to run, edit and deploy this site. |
 | [`docs/PROJECT_CONTEXT.md`](docs/PROJECT_CONTEXT.md) | Living state: decisions, phase, open questions. |
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Technical decisions and rejected alternatives. |
